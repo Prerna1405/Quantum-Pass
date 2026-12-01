@@ -1,0 +1,14 @@
+{
+  "name": "quantumpass",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QuantumPass — Quantum-Inspired Password Security Platform",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:frontend": "npm --prefix frontend run test",
+    "lint:frontend": "npm --prefix frontend run lint",
+    "dev:backend": "python -m uvicorn app.main:app --app-dir backend --reload --host 127.0.0.1 --port 8000",
+    "test:backend": "pytest tests/backend"
+  }
+}
